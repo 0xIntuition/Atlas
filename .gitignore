@@ -47,3 +47,4 @@ prisma/*
 
 # vscode
 .vscode
+.gstack/
